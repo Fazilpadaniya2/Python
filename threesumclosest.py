@@ -19,5 +19,7 @@ class Solution:
                 else:  
                     r -= 1
                 
-            
+        #the distance between twon number can be detrmined by the absolute value of them
+        #three pointers again same as threeSum
+        #remember to sort
         return nearest
